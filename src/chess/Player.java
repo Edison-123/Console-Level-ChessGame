@@ -1,0 +1,23 @@
+package chess;
+
+public class Player {
+    private final String name;
+    private int score;
+
+    public Player(String name) {
+        this.name = name;
+        this.score = 0;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void UpdateScore(int points) {
+        this.score+=points;
+    }
+
+    public int getScore() {
+        return score;
+    }
+}
